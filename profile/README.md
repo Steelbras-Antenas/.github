@@ -5,11 +5,12 @@
 <p align="center">
   <a href="https://steelbras.com.br"><img src="https://img.shields.io/badge/site-steelbras.com.br-0068A9?style=for-the-badge" alt="Site"></a>
   <img src="https://img.shields.io/badge/Presidente_Prudente-SP-45AD4B?style=for-the-badge" alt="Presidente Prudente, SP">
+  <img src="https://img.shields.io/badge/ISO-9001-0068A9?style=for-the-badge" alt="Certificação ISO 9001">
 </p>
 
 ## Olá! 👋
 
-A **Steelbras** é uma indústria brasileira de antenas para radiocomunicação, com sede em Presidente Prudente, interior de São Paulo.
+A **Steelbras** é uma indústria brasileira de antenas para radiocomunicação, com sede em Presidente Prudente, interior de São Paulo, e certificada **ISO 9001**.
 
 Nossas antenas atendem áreas em que a comunicação não pode falhar:
 
